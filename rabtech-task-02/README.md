@@ -12,6 +12,7 @@ All testing is strictly restricted to a local, intentionally vulnerable lab host
 * **Authorization:** Self-authorized educational lab owned and operated solely by Bhavsar Deval Sunilbhai.
 * **In-Scope Targets:**
   * Local vulnerable web app container (e.g., OWASP Juice Shop / DVWA on `127.0.0.1` / `192.168.56.x`).
+  * Local testing VM (Kali Linux attacker machine on the same host-only subnet).
 * **Out-of-Scope Targets (Strictly Forbidden):**
   * Any public IP address, university network, home Wi-Fi router, or third-party website.
   * Denial-of-Service (DoS), phishing, or destructive payloads.
